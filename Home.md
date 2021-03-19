@@ -1,6 +1,6 @@
 **Table of Contents**
 - [Introduction](#introduction)
-- [The Concept](#the-concept)
+- [The Concept](https://github.com/AppSecure-nrw/security-belts/wiki/The-Concept)
 - [Belt Activities](#belt-activities)
 - [Roles](#roles)
   * [Security Champion](#security-champion)
