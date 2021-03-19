@@ -1,1 +1,16 @@
-Welcome to the security-belts wiki!
+**Table of Contents**
+- [Introduction](#introduction)
+- [The Concept](#the-concept)
+- [Belt Activities](#belt-activities)
+- [Roles](#roles)
+  * [Security Champion](#security-champion)
+  * [Security Champion Guild](#security-champion-guild)
+- [Rituals](#rituals)
+  * [Weekly Review](#weekly-review)
+  * [Belt Assessment](#belt-assessment)
+  * [Yearly Refresh](#yearly-refresh)
+- [The Belts and their Activities](#the-belts-and-their-activities)
+  * [Prerequisites](#prerequisites)
+  * [Belts](#belts)
+- [Getting Started](#getting-started)
+- [Credits](#credits)
