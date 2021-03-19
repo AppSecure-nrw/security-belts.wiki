@@ -1,3 +1,4 @@
+- [Introduction](https://github.com/AppSecure-nrw/security-belts/wiki/Introduction)
 - [The Concept](https://github.com/AppSecure-nrw/security-belts/wiki/The-Concept)
 - [Belt Activities](https://github.com/AppSecure-nrw/security-belts/wiki/Belt-Activities)
 - [Roles](https://github.com/AppSecure-nrw/security-belts/wiki/Roles)
