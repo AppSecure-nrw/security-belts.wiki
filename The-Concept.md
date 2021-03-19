@@ -4,5 +4,5 @@ The white belt - with its activities - is our starting point and shall lay the o
 
 At the moment benefit and cost values are based on expert judgment. In the future, we seek to measure these values, so that the maturity model gets more accurate and profound. Furthermore, each belt follows the following rules, which we consider useful.
 
-Each Security Belt improves transparency to help the team to better understand and communicate to their stakeholders how well it ensures software security.
-Each Security Belt supports the team to automate and standardize their new security tasks by introducing at least one new tool.
+1. Each Security Belt improves transparency to help the team to better understand and communicate to their stakeholders how well it ensures software security.
+1. Each Security Belt supports the team to automate and standardize their new security tasks by introducing at least one new tool.
