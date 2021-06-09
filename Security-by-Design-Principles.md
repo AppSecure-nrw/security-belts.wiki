@@ -6,19 +6,19 @@ TODO
 
 TODO
 
-## Fail securely
+## Fail Securely
 
 TODO (Fail-safe Defaults)
 
-## Open Design
+## No Security by Obscurity
 
-TODO (No security by obscurity // Kerckhoff's Principle)
+TODO (Open Design // Kerckhoff's Principle)
 
 ## Detect and Record
 
 TODO
 
-## Don't trust
+## Don't Trust
 
 TODO (Be Reluctant to Trust //  Trust but verify)
 
@@ -38,12 +38,13 @@ TODO Compartmentalization
 
 TODO
 
-## Use secure defaults
+## Use Secure Defaults
 
 TODO
 
-## Don't invent security technology 
-Also known as: Do not reinvent the wheel
+## Don't Reinvent the Wheel
+
+Also known as: Don't Invent Security Technology 
 
 Even using security technology correctly is hard (e.g., [crypto](https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API)), correctly implementing them is even harder. Apart from crypto, this applies to other technologies like parsers, unparsers, data formats, and protocols as well. 
 
@@ -52,5 +53,6 @@ If you don't follow this principle, then you have to ensure:
 
 Notes: maintain, fix bug, detailed knowledge necessary
 
-## Don't trust your supply chain
+## Don't Trust Your Supply Chain
+
 (Use mainstream technology like OpenAPI for REST)
