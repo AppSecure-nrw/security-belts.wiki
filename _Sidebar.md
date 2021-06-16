@@ -8,3 +8,4 @@
   - [Weekly Review](https://github.com/AppSecure-nrw/security-belts/wiki/Weekly-Review)
   - [Belt Assessment](https://github.com/AppSecure-nrw/security-belts/wiki/Belt-Assessment)
   - [Yearly Refresh](https://github.com/AppSecure-nrw/security-belts/wiki/Yearly-Refresh)
+- [Security by Design Principles](https://github.com/AppSecure-nrw/security-belts/wiki/Security-by-Design-Principles)
