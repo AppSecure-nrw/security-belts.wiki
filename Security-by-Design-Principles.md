@@ -10,6 +10,14 @@ TODO
 
 TODO (Fail-safe Defaults)
 
+*Fail Securely* means whenever an error occurs in your software do not leak internal information and return into a state where the system is good to serve the next request.
+
+When implementing this principle:
+
+- Disable all debug output in production that is useful during development.
+- Configure middleware like application servers to not return version numbers, stacktrace, and technical error messages.
+- When receiving a malformed HTTP request, reject it rather than guessing the intended content.
+
 ## No Security by Obscurity
 
 TODO (Open Design // Kerckhoff's Principle)
