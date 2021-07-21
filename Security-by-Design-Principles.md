@@ -1,6 +1,6 @@
 ## Least Privilege 
 
-The concept of least privilege is to assign only the minimum necessary rights to perform required functions and should be in effect for the shortest duration possible. Its purpose is to minimize the risk by restricting the number of individuals with access to critical system security controls.
+The concept of least privilege is to assign only the minimum necessary rights to software components and individuals. They should only be able to perform their required functions. Its purpose is to minimize the risk by restricting the number of entities and individuals with access to critical systems.
 
 Further readings:
 * https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#implement-least-privilege
