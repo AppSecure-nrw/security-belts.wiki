@@ -18,14 +18,12 @@ Further readings:
 
 ## Fail Securely
 
-The concept of fail securely involves several actions such as *secure defaults*, *transactional security*, and *sanitizing return values*. In addition, a system should not exposes sensitive information about the failure. Elsewise, a potential attackers could gain additional knowledge for creating an attack.
+The concept of fail securely involves several actions such as *secure defaults*, *transactional security*, and *sanitizing return values*. As a general rule, whenever your software has to handle an occurring error, do not leak internal information and return into a state where the system is good to serve the next request.
 
 Further readings:
 * https://us-cert.cisa.gov/bsi/articles/knowledge/principles/failing-securely
 * https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#fail-safe-defaults
 * https://owasp.org/www-community/Fail_securely
-
-*Fail Securely* means whenever an error occurs in your software do not leak internal information and return into a state where the system is good to serve the next request.
 
 When implementing this principle:
 
