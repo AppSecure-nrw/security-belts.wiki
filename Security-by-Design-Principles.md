@@ -9,7 +9,7 @@ Further readings:
 
 ## Defense in Depth
 
-The concept of defense in depth refers to an approach in which a variety of security mechanisms are layered on top of each other to protect the confidentiality, integrity, availability, and authenticity of a network and the data it contains. No individual mechanism can prevent all cyber threats, collectively they provide protection against a wide range of threats while providing redundancy in the event that one mechanism fails.
+The concept of defense in depth refers to an approach in which a variety of security mechanisms are layered on top of each other to protect the confidentiality, integrity, availability, and authenticity of a network and the data it contains. No individual mechanism can prevent all cyber threats. Collectively, they provide protection against a wide range of threats while providing redundancy in the event that one mechanism fails.
 
 Further readings:
 * https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#defense-in-depth
