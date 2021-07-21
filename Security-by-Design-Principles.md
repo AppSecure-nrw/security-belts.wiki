@@ -18,7 +18,7 @@ Further readings:
 
 ## Fail Securely
 
-The concept of fail securely involves several actions such as *secure defaults*, *transactional security*, and *sanitizing return values*. A system that exposes sensitive information about the failure to potential attackers could provide additional knowledge for creating an attack.
+The concept of fail securely involves several actions such as *secure defaults*, *transactional security*, and *sanitizing return values*. In addition, a system should not exposes sensitive information about the failure. Elsewise, a potential attackers could gain additional knowledge for creating an attack.
 
 Further readings:
 * https://us-cert.cisa.gov/bsi/articles/knowledge/principles/failing-securely
