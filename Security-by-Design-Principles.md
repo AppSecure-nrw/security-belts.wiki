@@ -49,6 +49,7 @@ Furhter readings:
 * https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
 * https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=83545d57-eae8-4094-ac0c-ba42ce356896&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments
 * https://owasp.org/www-project-security-logging/migrated_content
+* https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#design-and-implement-audit-mechanisms
 
 ## Don't Trust
 
