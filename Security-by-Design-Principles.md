@@ -43,7 +43,12 @@ Further readings:
 
 ## Detect and Record
 
-TODO
+The concept of detect and record refers to the fact that logging is essential to provide critical forensic data to investigate a security breach and subsequently can assist in detecting and resolving security issues.
+
+Furhter readings:
+* https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+* https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=83545d57-eae8-4094-ac0c-ba42ce356896&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments
+* https://owasp.org/www-project-security-logging/migrated_content
 
 ## Don't Trust
 
