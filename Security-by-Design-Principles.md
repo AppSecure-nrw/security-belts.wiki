@@ -52,7 +52,7 @@ Further readings:
 
 ## Don't Trust
 
-The concept of don’t trust refers to the assumption that the environment in which a system resides is insecure. Trust in external systems, code or people should always be kept closely and never given loosely. Minimizing trust in other systems can increase the security of applications.
+The concept of don’t trust refers to the assumption that the environment in which a system resides is insecure. Trust in external systems, code, or people should always be limited and never given loosely. Minimize trust in other systems and always validate/sanitize inputs.
 
 Further readings:
 * https://us-cert.cisa.gov/bsi/articles/knowledge/principles/reluctance-to-trust
