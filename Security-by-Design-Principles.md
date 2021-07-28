@@ -61,7 +61,7 @@ Further readings:
 
 ## Keep It Simple
 
-Keep it simple to avoid risk. The complexity of a system is one factor in evaluating a system’s security. If the design, implementation, or security mechanisms are highly complex, then the likelihood of vulnerabilities increases.
+The concept keep it simple states that the complexity of a system is one factor in evaluating a system’s security. If the design, implementation, or security mechanisms are highly complex, then the likelihood of vulnerabilities increases.
 
 Further readings:
 * https://us-cert.cisa.gov/bsi/articles/knowledge/principles/economy-of-mechanism
