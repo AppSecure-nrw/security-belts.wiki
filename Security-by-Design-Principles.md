@@ -33,13 +33,14 @@ When implementing this principle:
 
 ## No Security by Obscurity
 
-No security by obscurity states that the security of an encryption method is better based on the secrecy of the key instead of the secrecy of the encryption algorithm. It is easier to keep a key secret than an algorithm. In case the key is compromised, it is easier to replace it with a new key than to reprogram the algorithm. 
+The concept of no security by obscurity states that the security of a system must be guaranteed, even if the whole design and source-code is publicly available. The most famous example is Kerckhoffs's Principle regarding encryption algorithms: It is easier to keep a key secret than an algorithm. In case the security is compromised, it is easier to replace the key than to fix the algorithm.
 
 Further readings:
 * https://us-cert.cisa.gov/bsi/articles/knowledge/principles/never-assuming-that-your-secrets-are-safe
 * https://wiki.owasp.org/index.php/Security_by_Design_Principles#Avoid_security_by_obscurity
 * https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#avoid-security-by-obscurity
 * https://stackoverflow.com/questions/533965/why-is-security-through-obscurity-a-bad-idea
+* https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle
 
 ## Detect and Record
 
