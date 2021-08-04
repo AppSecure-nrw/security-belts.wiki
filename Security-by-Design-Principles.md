@@ -84,10 +84,9 @@ Further readings:
 
 ## Separation of Privilege
 
-The separation of privilege refers to the approach that a system should ensure that multiple conditions are met before granting permissions. If an attacker is able to obtain one permission but not a second, the attacker might not be able to launch a successful attack.
+The separation of privilege refers to an approach that combines [Decomposition](https://github.com/AppSecure-nrw/security-belts/wiki/Security-by-Design-Principles#decomposition) and [Least Privilege](https://github.com/AppSecure-nrw/security-belts/wiki/Security-by-Design-Principles#least-privilege), which results in components and accounts with highly limited responsibilities and permissions. If an attacker is able to obtain one permission but not a second, the attacker might not be able to launch a successful attack.
 
 Further readings:
-* https://us-cert.cisa.gov/bsi/articles/knowledge/principles/separation-of-privilege
 * https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#separation-of-privilege
 * https://wiki.owasp.org/index.php/Security_by_Design_Principles#Separation_of_duties
 
