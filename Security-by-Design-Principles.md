@@ -77,7 +77,7 @@ Further readings:
 
 ## Decomposition
 
-The concept of decomposition describes the approach to logically partition subsystems. It ensures that a subsystem remains self-contained such that compromise of one subsystem does not result in compromise of another. 
+The concept of decomposition describes the approach to logically partition subsystems. It ensures that a subsystem remains self-contained such that a compromise of one subsystem does not result in a compromise of another. By following this principle, a more fine granular approach to [Least Privilege](https://github.com/AppSecure-nrw/security-belts/wiki/Security-by-Design-Principles#least-privilege) and [Don't Trust](https://github.com/AppSecure-nrw/security-belts/wiki/Security-by-Design-Principles#dont-trust) is possible.
 
 Further readings:
 * https://security-and-privacy-reference-architecture.readthedocs.io/en/latest/08-security-principles.html#compartmentalise (Compartmentalise)
