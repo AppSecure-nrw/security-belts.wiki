@@ -70,10 +70,9 @@ Further readings:
 
 ## Secure the Weakest Link
 
-The concept of secure the weakest link refers to the higher likelihood that attackers target a vulnerability in a software system than to infiltrate a strongly fortified component.
+The concept of secure the weakest link refers to the fact that attackers prefer the weakest component instead of strongly fortified ones for their attacks. This is why there must be an nearly equal level of security for all components.
 
 Further readings:
-* https://us-cert.cisa.gov/bsi/articles/knowledge/principles/securing-the-weakest-link
 * https://youtu.be/4qN3JBGd1g8?t=2464
 
 ## Decomposition
